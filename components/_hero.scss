@@ -1,0 +1,61 @@
+
+
+.hero_section
+{  width: 100%;
+    min-height: 100vh;
+    padding: 2rem;
+    padding-top: 100px;
+
+}
+
+.hero{
+  
+    background: url(../images/hero.jpg);
+    background-size: cover;
+    justify-content: flex-start;
+    align-items: center;
+     border-radius: 80px;
+    
+  
+}
+
+
+.hero_div{
+    width: 80%;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 3rem 4rem;
+}
+.hero_h1{
+    font-size: 7rem;
+    font-weight: 600;
+    color: white;
+    width: 80% ;
+    padding-top: 1rem;
+    text-shadow: 2px 2px 10px rgb(105, 105, 105);
+}
+
+.hero_btn{
+    justify-content: flex-start;
+    border-radius: 25px;
+    background-color: green;
+    color: white;
+    outline: none;
+border: none;
+ width: 15rem;
+ margin-top: 1rem;
+}
+
+.hero_hero_div_p{
+    margin-top: 2rem;
+    width: 35%;
+    color: white;
+    opacity: 0.4;
+    padding: 2rem 2rem 8rem 2rem;
+   ;
+}
+
+// .hero_p{
+//     color: white;
+//     width: 40%;
+// }

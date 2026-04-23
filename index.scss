@@ -1,0 +1,54 @@
+@use "./components/navbar";
+@use "./components/hero";
+@use "./components/section2";
+@use "./components/footer";
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+   background-color: var(--bgColor);
+   color: var(--Color2);
+    transition: background 0.3s, color 0.3s;
+
+} 
+:root{
+    --bgColor: #fff;
+    --color: black;
+    --Color2: rgb(5, 5, 49);
+}
+
+
+   [data-theme="dark"] {
+ --bgColor: rgb(5, 5, 49);
+  --color: #ffffff;
+}
+
+
+
+.flex{
+    display: flex;
+}
+
+
+.flex-center{
+    justify-content: center;
+    align-items: center;
+}
+.flex-spacebetween{
+        justify-content:space-between;
+    align-items: center;
+}
+
+.flex-start{
+     justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    padding: 0.7vw 2vw ;
+    outline: none;
+  font-size: 1.2rem;
+  
+}
